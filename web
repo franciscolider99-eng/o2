@@ -1,0 +1,5 @@
+git add .
+git commit -m "O2 website"
+# Creá un repo en github.com, luego:
+git remote add origin https://github.com/tu-usuario/o2-website.git
+git push -u origin main
